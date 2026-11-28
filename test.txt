@@ -1,0 +1,1 @@
+看看https://gh-proxy.com/https://raw.githubusercontent.com/huangzhongduo/hzwindowsos-update/main/update.txt能不能https://ghproxy.net/https://raw.githubusercontent.com/huangzhongduo/hzwindowsos-update/main/update.txt
